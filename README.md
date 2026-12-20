@@ -1,3 +1,4 @@
-# .github
+# conversas on GitHub
 
-The public profile of conversas on GitHub. The page itself is [profile/README.md](profile/README.md).
+The words and pictures of our profile page, [github.com/conversas-io](https://github.com/conversas-io). Our website is
+[conversas.io](https://conversas.io).
